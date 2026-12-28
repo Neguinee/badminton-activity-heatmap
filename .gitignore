@@ -17,3 +17,4 @@ videos/
 # weights/*.pt
 # weights/*.pth
 # weights/*.onnx
+.vscode/
