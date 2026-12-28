@@ -1,0 +1,19 @@
+# Môi trường ảo & cache Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Video thô & dữ liệu train dung lượng lớn
+data/
+videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Model nặng (nếu tải qua Releases / Drive thay vì push trực tiếp)
+# weights/*.pt
+# weights/*.pth
+# weights/*.onnx
