@@ -1,0 +1,28 @@
+{
+  "corners": [
+    [
+      526.5,
+      462.0
+    ],
+    [
+      1380.0,
+      469.5
+    ],
+    [
+      1732.5,
+      1078.5
+    ],
+    [
+      181.5,
+      1066.5
+    ]
+  ],
+  "court_width_m": 6.1,
+  "court_length_m": 13.4,
+  "order": [
+    "1. Top-Left",
+    "2. Top-Right",
+    "3. Bottom-Right",
+    "4. Bottom-Left"
+  ]
+}

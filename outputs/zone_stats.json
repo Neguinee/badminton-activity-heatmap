@@ -1,0 +1,20 @@
+{
+  "total_samples": 23892,
+  "in_court_samples": 23006,
+  "far_half": {
+    "samples": 9075,
+    "front_pct": 11.83,
+    "mid_pct": 78.15,
+    "back_pct": 10.02,
+    "left_pct": 48.57,
+    "right_pct": 51.43
+  },
+  "near_half": {
+    "samples": 13931,
+    "front_pct": 6.09,
+    "mid_pct": 71.68,
+    "back_pct": 22.22,
+    "left_pct": 51.38,
+    "right_pct": 48.62
+  }
+}

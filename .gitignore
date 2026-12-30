@@ -18,3 +18,5 @@ videos/
 # weights/*.pth
 # weights/*.onnx
 .vscode/
+runs/
+yolov8n.pt
